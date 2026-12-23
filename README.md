@@ -92,6 +92,7 @@ Front-End Development &nbsp;&nbsp;&nbsp;&nbsp; Databases &nbsp;&nbsp;&nbsp;&nbsp
 ## 📊 GitHub Stats:
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=wilmien-dev&theme=dark&hide_border=false)
+
 ![Profile Views](https://komarev.com/ghpvc/?username=wilmien-dev&label=Profile%20Views&color=blue&style=flat)
 ![Total Stars](https://img.shields.io/github/stars/wilmien-dev?style=flat&label=Total%20Stars&color=gold)
 
